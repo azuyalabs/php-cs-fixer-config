@@ -28,7 +28,6 @@ return RectorConfig::configure()
     ->withPreparedSets(
         deadCode: true,
         codeQuality: true,
-        typeDeclarations: true,
-        earlyReturn: true,
+        typeDeclarations: true
     )
     ->withComposerBased(phpunit: true);
